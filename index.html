@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <title></title> -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <video id="video" controls width="1260" height="720"></video>
+
+    <script>
+        var video = document.getElementById('video');
+        var videoSrc = "https://direct-studio-public.s3.us-east-1.amazonaws.com/hls/0e8a6259-5a67-4886-af0f-5e809d1670dc_video/0e8a6259-5a67-4886-af0f-5e809d1670dc_video.m3u8";
+
+        if (video.canPlayType('application/vnd.apple.mpegurl')) {
+            // Native HLS support (Safari)
+            video.src = videoSrc;
+        } else if (Hls.isSupported()) {
+            // Use HLS.js for browsers that don't support native HLS
+            var hls = new Hls();
+            hls.loadSource(videoSrc);
+            hls.attachMedia(video);
+        } else {
+            alert('Your browser does not support HLS streaming.');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+# Functional Source License, Version 1.1, MIT Future License
+
+## Abbreviation
+
+FSL-1.1-MIT
+
+## Notice
+
+Copyright 2025 Panchbhai Technologies LLP
+
+## Terms and Conditions
+
+### Licensor ("We")
+
+The party offering the Software under these Terms and Conditions.
+
+### The Software
+
+The software that We make available under these Terms and Conditions.
+
+### License Grant
+
+Subject to your compliance with this License Grant and the Patents, Redistribution,
+Trademarks, and Disclaimer sections below, We grant you the right to use, copy,
+modify, create derivative works, publicly perform, publicly display, and redistribute
+the Software for any Permitted Purpose identified below.
+
+### Permitted Purpose
+
+A Permitted Purpose is any purpose other than a Competing Use. A Competing Use means
+making the Software available to third parties as a commercial product or service
+that competes with Our products or services that use the Software.
+
+For clarity, the following are examples of permitted purposes:
+
+1. **Self-Hosting**: Hosting the Software for your own personal, internal business,
+   or organizational use
+2. **Evaluation**: Evaluating the Software for potential use
+3. **Development**: Developing applications or integrations using the Software
+4. **Education**: Using the Software for teaching, learning, or research
+5. **Non-Commercial**: Using the Software for non-profit or non-commercial purposes
+6. **White-Label for Own Use**: Creating a customized version for your own use
+
+The following are examples of Competing Uses (NOT permitted):
+
+1. **Hosted SaaS**: Offering the Software as a hosted service to third parties where
+   the primary value proposition is the Software itself
+2. **Commercial Product**: Selling, licensing, or distributing the Software or a
+   derivative as a commercial product
+3. **Managed Service**: Providing the Software as a managed service to third parties
+
+If you are uncertain whether your use is a Permitted Purpose, please contact us at
+support@directstudio.io.
+
+### Patents
+
+To the extent your use for a Permitted Purpose would necessarily infringe our patents,
+the license grant includes a license under our patents. If you make a claim against
+any party that the Software infringes or contributes to the infringement of any patent,
+then your patent license to the Software ends immediately.
+
+### Redistribution
+
+The Terms and Conditions apply to all copies, modifications, and derivatives of the
+Software.
+
+If you redistribute any copies, modifications, or derivatives of the Software, you
+must include a copy of or a link to these Terms and Conditions and make available
+any modifications you make to the Software in source code form.
+
+### Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+IN NO EVENT WILL WE HAVE ANY LIABILITY TO YOU ARISING OUT OF OR RELATED TO THE
+SOFTWARE, INCLUDING INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, EVEN
+IF WE HAVE BEEN INFORMED OF THEIR POSSIBILITY IN ADVANCE.
+
+### Trademarks
+
+Except for displaying the License details and identifying us as the origin of the
+Software, you have no right under these Terms and Conditions to use our trademarks,
+trade names, service marks, or product names.
+
+## Future License
+
+This license does NOT automatically convert to any other license. The Software
+remains under the Functional Source License indefinitely unless We explicitly
+choose to relicense it in the future.
+
+We reserve the right to offer the Software under different license terms, or to
+stop distribution under these terms at any time without notice.
+
+---
+
+**Contact for Commercial Licensing**: support@directstudio.io
+
+For questions about what constitutes a Permitted Purpose or to obtain a commercial
+license for Competing Uses, please contact us.

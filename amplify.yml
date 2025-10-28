@@ -1,0 +1,53 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - echo "DEEPGRAM_API_KEY=$DEEPGRAM_API_KEY" >> .env
+        - echo "DEEPGRAM_PROJECT_ID=$DEEPGRAM_PROJECT_ID" >> .env
+        - echo "OPENAI_API_KEY=$OPENAI_API_KEY" >> .env
+        - echo "OPENAI_API_KEY2=$OPENAI_API_KEY2" >> .env
+        - echo "GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" >> .env
+        - echo "GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" >> .env
+        - echo "HOME_DOMAIN=$HOME_DOMAIN" >> .env
+        - echo "GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" >> .env
+        - echo "CREDAWS_REGION=$CREDAWS_REGION" >> .env
+        - echo "CREDAWS_ACCESS_KEY_ID=$CREDAWS_ACCESS_KEY_ID" >> .env
+        - echo "CREDAWS_SECRET_ACCESS_KEY=$CREDAWS_SECRET_ACCESS_KEY" >> .env
+        - echo "CREDAWS_BUCKET_NAME=$CREDAWS_BUCKET_NAME" >> .env
+        - echo "CREDAWS_PUBLIC_BUCKET_NAME=$CREDAWS_PUBLIC_BUCKET_NAME" >> .env
+        - echo "GOOGLE_APPLICATION_CREDENTIALS=$GOOGLE_APPLICATION_CREDENTIALS" >> .env
+        - echo "GOOGLE_CLOUD_CREDENTIALS_JSON=$GOOGLE_CLOUD_CREDENTIALS_JSON" >> .env
+        - echo "NEXT_PUBLIC_POSTHOG_KEY=$NEXT_PUBLIC_POSTHOG_KEY" >> .env
+        - echo "NEXT_PUBLIC_POSTHOG_HOST=$NEXT_PUBLIC_POSTHOG_HOST" >> .env
+        - echo "RAZORPAY_WEBHOOK_SECRET=$RAZORPAY_WEBHOOK_SECRET" >> .env
+        - echo "RAZORPAY_KEY_ID=$RAZORPAY_KEY_ID" >> .env
+        - echo "RAZORPAY_KEY_SECRET=$RAZORPAY_KEY_SECRET" >> .env
+        - echo "OPENROUTER_API_KEY=$OPENROUTER_API_KEY" >> .env
+        - echo "RUNPOD_API_KEY=$RUNPOD_API_KEY" >> .env
+        - echo "RUNPOD_API_KEY2=$RUNPOD_API_KEY2" >> .env
+        - echo "NODE_ENV=$NODE_ENV" >> .env
+        - echo "PAYPAL_CLIENT_ID=$PAYPAL_CLIENT_ID" >> .env
+        - echo "PAYPAL_CLIENT_SECRET=$PAYPAL_CLIENT_SECRET" >> .env
+        - echo "NEXT_PUBLIC_SUPABASE_ANON_KEY=$NEXT_PUBLIC_SUPABASE_ANON_KEY" >> .env
+        - echo "SUPABASE_SECRET_KEY=$SUPABASE_SECRET_KEY" >> .env
+        - echo "NEXT_PUBLIC_SUPABASE_URL=$NEXT_PUBLIC_SUPABASE_URL" >> .env
+        - echo "NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL" >> .env
+        - echo "IPINFO_TOKEN=$IPINFO_TOKEN" >> .env
+        - echo "UPSTASH_REDIS_URL=$UPSTASH_REDIS_URL" >> .env
+        - echo "UPSTASH_REDIS_REST_URL=$UPSTASH_REDIS_REST_URL" >> .env
+        - echo "UPSTASH_REDIS_REST_TOKEN=$UPSTASH_REDIS_REST_TOKEN" >> .env
+        - echo "USE_LAMBDA=$USE_LAMBDA" >> .env
+        - echo "LAMBDA_ACCESS_KEY=$LAMBDA_ACCESS_KEY" >> .env
+        - echo "LAMBDA_SECRET_KEY=$LAMBDA_SECRET_KEY" >> .env
+        - npm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - node_modules/**/*
